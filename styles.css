@@ -51,13 +51,10 @@
 }
 
 .brand-mark {
-  width: 44px;
-  height: 44px;
+  width: 52px;
+  height: 42px;
   flex-shrink: 0;
-}
-
-.brand-bolt {
-  fill: var(--color-signal);
+  object-fit: contain;
 }
 
 .brand-text {
