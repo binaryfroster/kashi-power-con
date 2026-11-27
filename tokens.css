@@ -1,0 +1,104 @@
+:root {
+  color-scheme: light;
+
+  /* Spacing rhythm */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  /* Typographic scale (1.25 modular + fluid display) */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.15rem, 3.2vw + 0.65rem, 3.5rem);
+  --text-display: clamp(2.35rem, 4vw + 0.8rem, 4.35rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.25rem);
+  --text-title: clamp(1.25rem, 0.7vw + 0.9rem, 1.5625rem);
+  --text-lead: clamp(1.0625rem, 0.35vw + 0.95rem, 1.3125rem);
+
+  /* Motion timing */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  /* Semantic tokens */
+  --color-error: oklch(49.5% 0.205 27);
+  --color-success: oklch(44% 0.135 152);
+
+  /* Layout metrics (Hallmark 1440px grid & varied rhythm) */
+  --container: 1440px;
+  --gutter: 64px;
+  --gap-columns: 32px;
+  --section-gap-s: 120px;
+  --section-gap: 144px;
+  --section-gap-l: 176px;
+
+  /* Elevation layers */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* Surfaces (Committed posture: crisp white paper + Deep KP Cobalt field + Royal Cobalt accent + KP Crimson signal) */
+  --color-paper: oklch(99.5% 0.002 256);
+  --color-paper-2: oklch(96.8% 0.006 256);
+  --color-paper-3: oklch(94.0% 0.010 258);
+  --color-plate: oklch(100% 0 0);
+  --color-ink: oklch(17.5% 0.032 262);
+  --color-ink-2: oklch(34% 0.024 262);
+  --color-muted: oklch(46% 0.018 260);
+  --color-rule: oklch(89% 0.011 258);
+  --color-rule-2: oklch(78% 0.015 258);
+
+  /* Deep architectural cobalt surface (separate from primary accent footprint) */
+  --color-field: oklch(25% 0.13 262);
+  --color-field-rule: oklch(36% 0.12 262);
+  --color-field-ink: oklch(99.2% 0.002 256);
+
+  /* Brand primary: KP Royal Cobalt */
+  --color-accent: oklch(37% 0.165 262);
+  --color-accent-hover: oklch(30% 0.165 262);
+  --color-accent-wash: oklch(95.6% 0.022 258);
+  --color-accent-ink: oklch(99.4% 0.002 256);
+  --color-focus: oklch(44% 0.185 262);
+
+  /* Brand secondary signal: KP Crimson (#CC0101) */
+  --color-signal: oklch(49.5% 0.205 27);
+  --color-signal-wash: oklch(96.2% 0.022 27);
+
+  /* Typography */
+  --font-display: "Rethink Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-outlier: "JetBrains Mono", ui-monospace, monospace;
+  --tracking-display: -0.028em;
+  --display-weight: 700;
+
+  /* Geometry & clean shadows */
+  --radius-card: 8px;
+  --radius-panel: 12px;
+  --radius-input: 6px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --rule-bar: 2px;
+  --rule-datum: 3px;
+  --shadow-card: 0 1px 3px oklch(17.5% 0.032 262 / 0.06);
+  --shadow-stage: 0 20px 40px -16px oklch(25% 0.13 262 / 0.14);
+}
